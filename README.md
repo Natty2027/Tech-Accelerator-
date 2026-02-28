@@ -1,5 +1,7 @@
 # Tech Role Accelerator Engine 🚀
+
 App URL: https://ai.studio/apps/02ee6703-3399-42ab-8224-aee43d6afde5
+
 An advanced AI career educator and practical job simulator powered by Google's Gemini API. The Tech Role Accelerator helps users bridge the gap between theoretical knowledge and the actual day-to-day duties of various tech roles (e.g., Data Scientist, Product Manager, Software Engineer).
 
 ![Tech Role Accelerator](https://picsum.photos/seed/techrole/800/400?blur=2)
